@@ -20,7 +20,7 @@ These commands are present in the `DebugPlugin.py` file. It is safe to disable.
 | Command Name | Privilege Needed | Description | Arguments | Example |
 |--------------|------------------|-------------|-----------|---------|
 | `admintest` | Bot Admin | Pings back message on execution success. | N/A | `!!/admintest` |
-| `regusertest` | Any | Pings back message on execution success. | N/A | `!!/admintest` |
+| `regusertest` | Any | Pings back message on execution success. | N/A | `!!/regusertest` |
 | `start` | Any | Makes the bot ping back a "Hi!" message | N/A | `!!/start` |
 | `superusertest` | Superuser | Pings back message on execution success. | N/A | `!!/superusertest` |
 | `whoami` | Any | Gets basic data on running user, and returns it. | N/A | `!!/whoami` |
